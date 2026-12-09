@@ -1,0 +1,55 @@
+// All visible text lives here. Every key must exist in both languages (test/check.js enforces it).
+// The clinic, doctor, prices and phone number are invented.
+const STRINGS = {
+  en: {
+    "title": "Nile Smile Dental (sample clinic) - starter",
+    "banner": "Sample site with invented content. No real clinic. Replace every text, price and number before use.",
+    "brand": "Nile Smile Dental",
+    "nav.services": "Services", "nav.hours": "Hours", "nav.contact": "Contact",
+    "hero.title": "Gentle dental care, in Arabic and English",
+    "hero.lead": "A sample landing page for a small dental clinic. The page switches between English (left to right) and Arabic (right to left).",
+    "hero.cta": "Request an appointment",
+    "services.title": "Services",
+    "svc.1.t": "Check-up and cleaning", "svc.1.d": "A routine visit. Sample text.",
+    "svc.2.t": "Fillings", "svc.2.d": "Repair of a small cavity. Sample text.",
+    "svc.3.t": "Whitening", "svc.3.d": "Cosmetic treatment. Sample text.",
+    "price.from": "Sample price from", "price.unit": "EGP",
+    "hours.title": "Opening hours",
+    "hours.row1": "Saturday to Thursday: 10:00 to 20:00", "hours.row2": "Friday: closed",
+    "form.title": "Request an appointment",
+    "form.name": "Your name", "form.phone": "Phone number", "form.service": "Service",
+    "form.submit": "Prepare request",
+    "form.note": "This form sends nothing. It only shows the request on this page.",
+    "form.result": "Request prepared (not sent): {name}, {phone}, {service}.",
+    "form.missing": "Please fill in your name and phone number.",
+    "contact.title": "Contact", "contact.addr": "12 Sample Street, Cairo (invented address)", "contact.phone": "Phone: 0100 000 0000 (not a real number)",
+    "footer": "Starter template by the5vs. Not a real clinic.",
+    "lang.switch": "العربية"
+  },
+  ar: {
+    "title": "نايل سمايل لطب الأسنان (عيادة تجريبية) - قالب",
+    "banner": "موقع تجريبي بمحتوى مختلق. لا توجد عيادة حقيقية. غيّر كل نص وسعر ورقم قبل الاستخدام.",
+    "brand": "نايل سمايل لطب الأسنان",
+    "nav.services": "الخدمات", "nav.hours": "المواعيد", "nav.contact": "التواصل",
+    "hero.title": "رعاية لطيفة للأسنان بالعربية والإنجليزية",
+    "hero.lead": "صفحة هبوط تجريبية لعيادة أسنان صغيرة. تتبدل الصفحة بين الإنجليزية (من اليسار لليمين) والعربية (من اليمين لليسار).",
+    "hero.cta": "اطلب موعدًا",
+    "services.title": "الخدمات",
+    "svc.1.t": "كشف وتنظيف", "svc.1.d": "زيارة دورية. نص تجريبي.",
+    "svc.2.t": "حشوات", "svc.2.d": "علاج تسوس صغير. نص تجريبي.",
+    "svc.3.t": "تبييض", "svc.3.d": "علاج تجميلي. نص تجريبي.",
+    "price.from": "سعر تجريبي يبدأ من", "price.unit": "جنيه",
+    "hours.title": "مواعيد العمل",
+    "hours.row1": "السبت إلى الخميس: من 10:00 إلى 20:00", "hours.row2": "الجمعة: مغلق",
+    "form.title": "اطلب موعدًا",
+    "form.name": "الاسم", "form.phone": "رقم الهاتف", "form.service": "الخدمة",
+    "form.submit": "جهّز الطلب",
+    "form.note": "هذا النموذج لا يرسل شيئًا. يعرض الطلب في هذه الصفحة فقط.",
+    "form.result": "تم تجهيز الطلب (لم يُرسل): {name}، {phone}، {service}.",
+    "form.missing": "من فضلك اكتب الاسم ورقم الهاتف.",
+    "contact.title": "التواصل", "contact.addr": "12 شارع تجريبي، القاهرة (عنوان مختلق)", "contact.phone": "الهاتف: 0100 000 0000 (ليس رقمًا حقيقيًا)",
+    "footer": "قالب من the5vs. ليست عيادة حقيقية.",
+    "lang.switch": "English"
+  }
+};
+if (typeof module !== "undefined") module.exports = { STRINGS };

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nile Smile Dental (sample clinic) - starter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="banner" data-i18n="banner"></p>
+<header class="top">
+  <strong class="brand" data-i18n="brand"></strong>
+  <nav>
+    <a href="#services" data-i18n="nav.services"></a>
+    <a href="#hours" data-i18n="nav.hours"></a>
+    <a href="#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <button id="lang-toggle" type="button" data-i18n="lang.switch"></button>
+</header>
+<main>
+  <section class="hero">
+    <h1 data-i18n="hero.title"></h1>
+    <p data-i18n="hero.lead"></p>
+    <a class="cta" href="#appt" data-i18n="hero.cta"></a>
+  </section>
+  <section id="services">
+    <h2 data-i18n="services.title"></h2>
+    <div class="cards">
+      <article><h3 data-i18n="svc.1.t"></h3><p data-i18n="svc.1.d"></p><p class="price"><span data-i18n="price.from"></span> <bdi>400</bdi> <span data-i18n="price.unit"></span></p></article>
+      <article><h3 data-i18n="svc.2.t"></h3><p data-i18n="svc.2.d"></p><p class="price"><span data-i18n="price.from"></span> <bdi>600</bdi> <span data-i18n="price.unit"></span></p></article>
+      <article><h3 data-i18n="svc.3.t"></h3><p data-i18n="svc.3.d"></p><p class="price"><span data-i18n="price.from"></span> <bdi>1500</bdi> <span data-i18n="price.unit"></span></p></article>
+    </div>
+  </section>
+  <section id="hours">
+    <h2 data-i18n="hours.title"></h2>
+    <ul><li data-i18n="hours.row1"></li><li data-i18n="hours.row2"></li></ul>
+  </section>
+  <section>
+    <h2 data-i18n="form.title"></h2>
+    <form id="appt">
+      <label><span data-i18n="form.name"></span><input name="name" autocomplete="off"></label>
+      <label><span data-i18n="form.phone"></span><input name="phone" inputmode="tel" dir="ltr" autocomplete="off"></label>
+      <label><span data-i18n="form.service"></span>
+        <select name="service"><option data-i18n="svc.1.t"></option><option data-i18n="svc.2.t"></option><option data-i18n="svc.3.t"></option></select></label>
+      <button type="submit" data-i18n="form.submit"></button>
+      <p class="note" data-i18n="form.note"></p>
+      <p id="form-result" role="status"></p>
+    </form>
+  </section>
+  <section id="contact">
+    <h2 data-i18n="contact.title"></h2>
+    <p data-i18n="contact.addr"></p><p data-i18n="contact.phone"></p>
+  </section>
+</main>
+<footer data-i18n="footer"></footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
