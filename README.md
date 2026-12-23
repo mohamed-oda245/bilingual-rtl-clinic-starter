@@ -1,5 +1,7 @@
 # Bilingual RTL clinic website starter
 
+[![tests](https://github.com/mohamed-oda245/bilingual-rtl-clinic-starter/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamed-oda245/bilingual-rtl-clinic-starter/actions/workflows/tests.yml)
+
 A one-page clinic site that switches between English (left to right) and Arabic (right to left). Plain HTML, CSS and JavaScript. No framework, no build step, no network calls.
 
 **Live demo:** https://mohamed-oda245.github.io/bilingual-rtl-clinic-starter/demo/
@@ -26,6 +28,8 @@ Everything on the page. "Nile Smile Dental", the services, the prices, the openi
 - The Arabic is written for a sample page and was not reviewed by a clinic. Have a native speaker read your final text.
 - Only two languages. A third language needs a new block in `i18n.js` and a `dir` rule if it is right to left.
 - Not tested in Safari or on real devices. Tested in headless Chrome at 390 px and 1280 px wide.
+
+`.github/workflows/tests.yml` runs `check.js` on every push: 16 file checks, no dependencies. The suite was shown to fail before the badge went up: forcing `dir="ltr"` on the page so the Arabic side stops switching to right to left failed "page sets dir on <html> at start and the script flips it".
 
 ## Tests
 
